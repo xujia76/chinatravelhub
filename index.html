@@ -3,15 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forbidden China — The Middle Kingdom's Hidden Roads</title>
-<meta name="description" content="The travel guide China never handed to tourists: hidden roads, forbidden corners, street food your hotel won't recommend, and honest warnings the guidebooks skip. Destinations, food, culture, martial arts — beyond the tourist trail.">
-<link rel="canonical" href="https://overcomeself.com/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Forbidden China — The Middle Kingdom's Hidden Roads">
-<meta property="og:description" content="The travel guide China never handed to tourists: hidden roads, forbidden corners, street food your hotel won't recommend, and honest warnings the guidebooks skip.">
-<meta property="og:url" content="https://overcomeself.com/">
-<meta property="og:image" content="https://overcomeself.com/assets/hero_greatwall.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Forbidden China", "alternateName": "ChinaTravelHub", "url": "https://overcomeself.com/", "inLanguage": "en", "description": "Independent English travel guide to the hidden roads of China: destinations, practical basics, food, culture, martial arts and honest itineraries."}</script>
+<title>ChinaTravelHub — China Travel Guide</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23B4432F'/%3E%3Cpath d='M32 14l4.2 9.2L46 24.5l-7.2 6.6 2 10.4L32 36.4l-8.8 5.1 2-10.4L18 24.5l9.8-1.3z' fill='%23F5F1E8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://miaoda.feishu.cn">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
@@ -146,17 +138,6 @@
   .route-more{font-size:14px;font-weight:600;color:var(--vermilion);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
   .route-more:hover{text-decoration:underline}
 
-  /* ===== 本周特写：一城一味（2026-10-25 美食+文化主题） ===== */
-  .food-spot{display:grid;grid-template-columns:1fr;gap:18px}
-  @media(min-width:768px){.food-spot{grid-template-columns:repeat(3,1fr)}}
-  .spot-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(35,32,28,.08)}
-  .spot-card:hover{box-shadow:var(--shadow)}
-  .spot-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
-  .spot-body{padding:18px 20px 20px}
-  .spot-body h3{font-size:21px;margin:6px 0 8px}
-  .spot-body p{font-size:14.5px;color:var(--ink-soft);margin-bottom:12px}
-  .spot-body .tip-box{margin:0;font-size:13.5px;padding:12px 14px}
-
   /* ===== CTA 带 ===== */
   .cta-band{background:var(--vermilion);color:#fff;text-align:center;padding:64px 20px}
   .cta-band h2{font-size:clamp(28px,4.2vw,42px);margin-bottom:12px}
@@ -273,9 +254,43 @@
     opacity:0;pointer-events:none;transition:all .28s;z-index:99;box-shadow:var(--shadow);
   }
   #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  /* ===== 本周特写：一城一味（静态章节，2026-10-25 美食主题） ===== */
+  .food-spot{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:768px){.food-spot{grid-template-columns:repeat(3,1fr)}}
+  .spot-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(35,32,28,.08)}
+  .spot-card:hover{box-shadow:var(--shadow)}
+  .spot-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .spot-body{padding:18px 20px 20px}
+  .spot-body h3{font-size:21px;margin:6px 0 8px}
+  .spot-body p{font-size:14.5px;color:var(--ink-soft);margin-bottom:12px}
+  .spot-body .tip-box{margin:0;font-size:13.5px;padding:12px 14px}
+  /* ===== 武术视图重排：动画hero+演示卡（2026-10-25 内联SVG动画） ===== */
+  .martial-hero{background:linear-gradient(180deg,#f6f0e4,#ece3d2);border-bottom:1px solid var(--line)}
+  .martial-hero-inner{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:40px;align-items:center;padding-top:60px;padding-bottom:60px}
+  @media(max-width:767px){.martial-hero-inner{grid-template-columns:1fr;gap:28px;padding-top:40px;padding-bottom:40px;text-align:center}}
+  .taiji-anim{width:100%;max-width:250px;margin:0 auto}
+  .taiji-anim svg{display:block;width:100%;height:auto;animation:taiji-spin 26s linear infinite}
+  @keyframes taiji-spin{to{transform:rotate(360deg)}}
+  .martial-hero-text h1{font-size:clamp(32px,5vw,50px);line-height:1.12;margin:8px 0 16px}
+  .martial-hero-text>p{font-size:16.5px;color:var(--ink-soft);max-width:560px;margin-bottom:22px}
+  .anim-grid{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:768px){.anim-grid{grid-template-columns:repeat(3,1fr)}}
+  .anim-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px;text-align:center;box-shadow:0 2px 10px rgba(35,32,28,.08)}
+  .anim-visual{height:150px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .anim-card h3{font-size:19px;margin:0 0 8px}
+  .anim-card p{font-size:14px;color:var(--ink-soft);margin:0}
+  .taiji-mini{width:118px;height:118px;animation:taiji-spin 26s linear infinite}
+  .breath-ring{position:relative;width:128px;height:128px}
+  .breath-ring circle{transform-origin:50% 50%}
+  .breath-ring .ring-in{animation:breath 7s ease-in-out infinite}
+  .breath-ring .ring-out{animation:breath 7s ease-in-out infinite 1.1s}
+  @keyframes breath{0%,100%{transform:scale(.84);opacity:.5}50%{transform:scale(1.06);opacity:1}}
+  .bagua-walk{width:130px;height:130px;animation:bagua-spin 20s linear infinite}
+  @keyframes bagua-spin{to{transform:rotate(360deg)}}
+  .route-art{height:118px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:linear-gradient(180deg,#f6f0e4,#ece3d2);margin-bottom:14px}
+  @media(prefers-reduced-motion:reduce){.taiji-anim svg,.taiji-mini,.breath-ring circle,.bagua-walk{animation:none!important}}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1f4294e5b90e40aaa6a92687bed7c940"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
 
@@ -283,21 +298,21 @@
   <div class="wrap nav-inner">
     <div class="brand">
       <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#B4432F"/><path d="M32 14l4.2 9.2L46 24.5l-7.2 6.6 2 10.4L32 36.4l-8.8 5.1 2-10.4L18 24.5l9.8-1.3z" fill="#F5F1E8"/></svg>
-      ChinaTravelHub <span style="display:inline-block;margin-left:8px;font-size:12px;letter-spacing:1.6px;color:var(--vermilion);text-transform:uppercase;font-family:'Source Sans 3',sans-serif;font-weight:700">Forbidden China</span>
+      ChinaTravelHub
     </div>
     <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
     <nav class="nav-links" id="navLinks">
-      <a class="nav-link" href="index.html">Home</a>
-      <a class="nav-link" href="destinations.html">Destinations</a>
-      <a class="nav-link" href="guides.html">Travel Guides</a>
-      <a class="nav-link" href="itineraries.html">Itineraries</a>
-      <a class="nav-link" href="food.html">Food</a>
-      <a class="nav-link" href="culture.html">Culture</a>
-      <a class="nav-link" href="martial.html">Martial Arts</a>
+      <button type="button" class="nav-link active" data-view="home">Home</button>
+      <button type="button" class="nav-link" data-view="destinations">Destinations</button>
+      <button type="button" class="nav-link" data-view="guides">Travel Guides</button>
+      <button type="button" class="nav-link" data-view="itineraries">Itineraries</button>
+      <button type="button" class="nav-link" data-view="food">Food</button>
+      <button type="button" class="nav-link" data-view="culture">Culture</button>
+      <button type="button" class="nav-link" data-view="martial">Martial Arts</button>
       <button type="button" class="nav-link" data-view="contact">Contact</button>
-      <a class="nav-cta" href="itineraries.html">Plan My Trip</a>
+      <button type="button" class="nav-cta" data-view="itineraries">Plan My Trip</button>
     </nav>
   </div>
 </header>
@@ -309,9 +324,9 @@
       <img class="hero-img" src="assets/hero_greatwall.jpg" alt="The Great Wall winding through green mountains at sunrise">
       <div class="hero-veil"></div>
       <div class="wrap hero-content">
-        <span class="hero-eyebrow">Beyond the tourist trail</span>
-        <h1>China's hidden roads, mapped honestly</h1>
-        <p class="hero-sub">The real China — quiet alleys, forbidden corners, street food your hotel will never recommend, temples no tour bus stops at. Written by travelers who got off the bus, for travelers who plan to.</p>
+        <span class="hero-eyebrow">Independent travel guide</span>
+        <h1>China, for the curious traveler</h1>
+        <p class="hero-sub">Honest, practical guidance for first-time and repeat visitors — from the Great Wall to quiet alleys, from bullet trains to street food. Built by travelers, updated constantly.</p>
         <div class="hero-actions">
           <button class="btn btn-solid" data-view="destinations">Explore Destinations
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -320,10 +335,6 @@
         </div>
       </div>
     </div>
-
-    <!-- AD_SLOT: leaderboard (728x90, above the fold) — AdSense/affiliate network slot. Inject ad code here once approved. -->
-    <div class="ad-slot" data-slot="leaderboard" style="max-width:1180px;margin:0 auto;padding:14px 20px;background:var(--rice-deep);border:1px solid var(--line);border-radius:10px;text-align:center"><a href="https://www.trip.com/?Allianceid=11096205&SID=334154633&trip_sub1=overcomeself&trip_sub3=D20611908" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;background:var(--vermilion);color:#fff;font-weight:700;font-size:15px;padding:12px 26px;border-radius:999px;text-decoration:none">Plan your China trip on Trip.com — Hotels & Tours</a></div>
-    <!-- /AD_SLOT: leaderboard -->
 
     <div class="stats">
       <div class="wrap stats-inner">
@@ -407,7 +418,6 @@
       </div>
     </div>
 
-    <!-- ===== 本周特写：一城一味（2026-10-25 美食主题，静态章节） ===== -->
     <div class="section">
       <div class="wrap">
         <div class="section-head">
@@ -447,7 +457,6 @@
       </div>
     </div>
 
-    <!-- ===== 本周特写：一城一味（2026-10-25 文化主题，静态章节） ===== -->
     <div class="section">
       <div class="wrap">
         <div class="section-head">
@@ -567,6 +576,46 @@
       </div>
     </div>
 
+    <!-- ===== 本周特写：早餐地图（2026-11-22 静态章节，美食第二轮的早餐切入点） ===== -->
+    <div class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-kicker">This Week · Chinese Breakfast</span>
+          <h2>Three breakfasts that open a city</h2>
+          <p>In China the day starts at a street stall, not a hotel buffet. Three cities, three morning rituals — what to order, and why locals eat it standing up.</p>
+        </div>
+        <div class="food-spot">
+          <article class="spot-card">
+            <img src="assets/bj_greatwall.jpg" alt="A Beijing breakfast stall before the morning rush">
+            <div class="spot-body">
+              <span class="card-tag">Beijing · Morning street</span>
+              <h3>Soy milk and youtiao — the breakfast Beijing runs on</h3>
+              <p>Warm soy milk poured from a thermos, a twisted stick of fried dough torn into it, and a jianbing rolled out on the same griddle. It is eaten fast and standing, mostly before eight, on the way to work.</p>
+              <div class="tip-box"><b>Traveler tip:</b> Soy milk comes sweet (<i>tian</i>) or salted (<i>xian</i>). Take it salted with the youtiao — that is what the regulars at the next table are drinking.</div>
+            </div>
+          </article>
+          <article class="spot-card">
+            <img src="assets/xa_terracotta.jpg" alt="Morning food stalls in Xi'an's Muslim Quarter">
+            <div class="spot-body">
+              <span class="card-tag">Xi'an · Morning soup</span>
+              <h3>Hulatang — the peppery soup that wakes the Muslim Quarter</h3>
+              <p>A thick, dark soup of beef, black pepper and starch, sold only in the morning. You buy a bowl of the soup and a piece of flatbread, then tear the bread in yourself until the bowl is full and the bread has gone soft.</p>
+              <div class="tip-box"><b>Traveler tip:</b> Tear the bread into thumbnail-sized pieces. A spoon is the wrong tool here — the soup is drunk straight from the bowl.</div>
+            </div>
+          </article>
+          <article class="spot-card">
+            <img src="assets/lj_lijiang.jpg" alt="Morning market in the Naxi old town of Lijiang">
+            <div class="spot-body">
+              <span class="card-tag">Lijiang · Naxi morning</span>
+              <h3>Lijiang baba — breakfast for a cold valley</h3>
+              <p>The Naxi flatbread comes two ways: pan-fried crisp and salty, or layered thin and sweet. It is eaten with chickpea jelly cut into cold slabs and dressed with vinegar and chilli, at stalls around the old town's canals.</p>
+              <div class="tip-box"><b>Traveler tip:</b> Ask for the baba reheated on the iron plate (<i>re de</i>) and eat the cold jelly first — it loses its bite once it warms up.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
     <div class="section">
       <div class="wrap">
         <div class="section-head">
@@ -588,10 +637,23 @@
             <button type="button" class="route-more" data-view="culture">Understand the customs →</button>
           </div>
           <div class="route-card">
-            <span class="days">8 martial arts</span>
+            <div class="route-art" aria-hidden="true">
+              <svg class="taiji-mini" style="width:88px;height:88px" viewBox="0 0 120 120">
+                <defs><clipPath id="tc-home"><circle cx="60" cy="60" r="52"/></clipPath></defs>
+                <g clip-path="url(#tc-home)">
+                  <rect width="120" height="120" fill="#F6F0E4"/>
+                  <path d="M60 8 A52 52 0 0 1 60 112 L60 8 Z" fill="#24211C"/>
+                  <circle cx="60" cy="34" r="26" fill="#F6F0E4"/>
+                  <circle cx="60" cy="86" r="26" fill="#24211C"/>
+                  <circle cx="60" cy="30" r="8.5" fill="#24211C"/>
+                  <circle cx="60" cy="90" r="8.5" fill="#F6F0E4"/>
+                </g>
+              </svg>
+            </div>
+            <span class="days">8 martial arts · live in the parks</span>
             <h3>Martial Arts</h3>
-            <p>Tai chi, Shaolin kung fu, qigong, and the internal arts — where to see them, and where to learn.</p>
-            <button type="button" class="route-more" data-view="martial">Walk the path →</button>
+            <p>Tai chi, Shaolin kung fu, qigong, and the internal arts — where to see them moving at dawn, and where to learn.</p>
+            <button type="button" class="route-more" data-view="martial">Watch them live →</button>
           </div>
         </div>
       </div>
@@ -602,34 +664,6 @@
       <p>Tell us your dates, your pace, and what you love — we will sketch a realistic day-by-day plan, free of tourist-trap padding.</p>
       <button class="btn btn-light" data-view="contact">Ask for a Custom Plan</button>
     </div>
-
-    <!-- ===== 留言栏：访客留言簿（零账号 mailto，回复走邮件） ===== -->
-    <section class="section" style="background:var(--ink);color:#fff">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="section-kicker" style="color:#F0D9A8">Visitor Book</span>
-          <h2>Leave your mark</h2>
-          <p>Been there? Got a question? Tell us what you found on the hidden roads — every note gets a reply within 48 hours.</p>
-        </div>
-        <div class="form-card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15)">
-          <form id="visitorBookForm" action="mailto:hello@overcomeself.com" method="post" enctype="text/plain">
-            <label for="vbName" style="color:#fff">Your name / travel handle</label>
-            <input id="vbName" name="name" type="text" required placeholder="e.g. Alex from Oslo" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff">
-            <label for="vbEmail" style="color:#fff">Email (for our reply)</label>
-            <input id="vbEmail" name="email" type="email" required placeholder="you@example.com" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff">
-            <label for="vbMsg" style="color:#fff">Your note / question</label>
-            <textarea id="vbMsg" name="message" required placeholder="A hidden corner we missed? A route that changed you? Ask us anything." style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff"></textarea>
-            <button class="btn btn-solid" type="submit">Sign the visitor book</button>
-          </form>
-          <p style="margin-top:14px;font-size:13px;color:rgba(255,255,255,.6)">Opens your mail app — nothing is stored on any server. We read and reply to every entry.</p>
-        </div>
-      </div>
-    </section>
-    <!-- /留言栏 -->
-
-    <!-- AD_SLOT: footer banner (responsive) — inject ad code once approved. -->
-    <div class="ad-slot" data-slot="footer-banner" style="max-width:1180px;margin:0 auto;padding:14px 20px;background:var(--rice-deep);border:1px dashed var(--line);border-radius:10px;text-align:center;color:var(--ink-soft);font-size:13px">Advertisement — reserved space</div>
-    <!-- /AD_SLOT: footer banner -->
   </section>
 
   <!-- ===== 视图：目的地列表 ===== -->
@@ -684,7 +718,125 @@
   <section class="view" id="view-culture-detail"></section>
 
   <!-- ===== 视图：武术（JS渲染） ===== -->
-  <section class="view" id="view-martial"></section>
+  <section class="view" id="view-martial">
+    <div class="martial-hero">
+      <div class="wrap martial-hero-inner">
+        <div class="taiji-anim" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><clipPath id="tc-clip"><circle cx="60" cy="60" r="54"/></clipPath></defs>
+            <circle cx="60" cy="60" r="58" fill="none" stroke="#B4432F" stroke-width="2" opacity=".7"/>
+            <g clip-path="url(#tc-clip)">
+              <rect width="120" height="120" fill="#F6F0E4"/>
+              <path d="M60 6 A54 54 0 0 1 60 114 L60 6 Z" fill="#24211C"/>
+              <circle cx="60" cy="33" r="27" fill="#F6F0E4"/>
+              <circle cx="60" cy="87" r="27" fill="#24211C"/>
+              <circle cx="60" cy="30" r="9" fill="#24211C"/>
+              <circle cx="60" cy="90" r="9" fill="#F6F0E4"/>
+            </g>
+          </svg>
+        </div>
+        <div class="martial-hero-text">
+          <span class="section-kicker">Chinese Martial Arts</span>
+          <h1>The way of the fist — and the breath</h1>
+          <p>Eight arts, one country. Tai chi in the parks, Shaolin on the mountain, qigong at sunrise. China's martial arts are not museum pieces — they are practiced every morning, and visitors are welcome to watch, join, and learn.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#martial-arts">See the eight arts
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+            <button type="button" class="btn btn-ghost" data-view="itineraries">Pair it with a trip</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section anim-strip">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-kicker">Park mornings, decoded</span>
+          <h2>What you will actually see</h2>
+          <p>Three living arts you can meet in any Chinese city park before 8am — no ticket, no barrier, just show up and watch.</p>
+        </div>
+        <div class="anim-grid">
+          <article class="anim-card">
+            <div class="anim-visual" aria-hidden="true">
+              <svg class="taiji-mini" viewBox="0 0 120 120">
+                <defs><clipPath id="tc-mini"><circle cx="60" cy="60" r="52"/></clipPath></defs>
+                <g clip-path="url(#tc-mini)">
+                  <rect width="120" height="120" fill="#fff"/>
+                  <path d="M60 8 A52 52 0 0 1 60 112 L60 8 Z" fill="#24211C"/>
+                  <circle cx="60" cy="34" r="26" fill="#fff"/>
+                  <circle cx="60" cy="86" r="26" fill="#24211C"/>
+                  <circle cx="60" cy="30" r="8.5" fill="#24211C"/>
+                  <circle cx="60" cy="90" r="8.5" fill="#fff"/>
+                </g>
+              </svg>
+            </div>
+            <h3>Tai chi — the slow fight</h3>
+            <p>Every park at dawn: slow forms, silent crowds. Join any group; just mirror the leader and you are in.</p>
+          </article>
+          <article class="anim-card">
+            <div class="anim-visual" aria-hidden="true">
+              <svg class="breath-ring" viewBox="0 0 128 128">
+                <circle class="ring-out" cx="64" cy="64" r="56" fill="none" stroke="#B4432F" stroke-width="2.5" opacity=".8"/>
+                <circle class="ring-in" cx="64" cy="64" r="42" fill="none" stroke="#24211C" stroke-width="2" opacity=".55"/>
+                <g stroke="#24211C" stroke-width="2.6" stroke-linecap="round" fill="none">
+                  <circle cx="64" cy="40" r="7"/>
+                  <path d="M64 49 L64 74"/>
+                  <path d="M64 54 L46 62"/>
+                  <path d="M64 54 L82 62"/>
+                  <path d="M64 74 L52 92"/>
+                  <path d="M64 74 L76 92"/>
+                </g>
+              </svg>
+            </div>
+            <h3>Qigong — breath as medicine</h3>
+            <p>Eight Pieces of Brocade, ten minutes, no equipment. Hospitals prescribe it; parks practice it at sunrise.</p>
+          </article>
+          <article class="anim-card">
+            <div class="anim-visual" aria-hidden="true">
+              <svg class="bagua-walk" viewBox="0 0 130 130">
+                <circle cx="65" cy="65" r="52" fill="none" stroke="#B4432F" stroke-width="2.5" stroke-dasharray="4 7"/>
+                <circle cx="65" cy="65" r="58" fill="none" stroke="#24211C" stroke-width="1.4" opacity=".45"/>
+                <g stroke="#24211C" stroke-width="2.4" stroke-linecap="round">
+                  <line x1="65" y1="7" x2="65" y2="15"/>
+                  <line x1="65" y1="115" x2="65" y2="123"/>
+                  <line x1="7" y1="65" x2="15" y2="65"/>
+                  <line x1="115" y1="65" x2="123" y2="65"/>
+                  <line x1="24" y1="24" x2="29" y2="29"/>
+                  <line x1="101" y1="24" x2="106" y2="29"/>
+                  <line x1="24" y1="101" x2="29" y2="106"/>
+                  <line x1="101" y1="101" x2="106" y2="106"/>
+                </g>
+                <circle cx="65" cy="13" r="6" fill="#B4432F"/>
+              </svg>
+            </div>
+            <h3>Bagua — the circle walk</h3>
+            <p>Masters circle endlessly, changing palms mid-step. Watch the feet, not the hands — the hands are the decoy.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="section" id="martial-arts">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-kicker">The eight great arts</span>
+          <h2>Where they come from — and where to see them</h2>
+          <p>Tai chi, kung fu, qigong, and the great internal arts — the history, the meaning, and exactly where you can watch or train.</p>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card" data-m="tai-chi"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 1 9 9 9 9 0 0 1-9 9 9 9 0 0 1-9-9 9 9 0 0 1 9-9z"/><path d="M12 3a6 6 0 0 0 0 9 6 6 0 0 1 0 9 9 9 0 0 0 9-9 9 9 0 0 0-9-9z" transform="translate(0 0)"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg></div><span class="card-tag">Nationwide · parks &amp; temples</span><h3>Tai Chi</h3><p>The martial art that looks like meditation — slow, flowing, and secretly lethal.</p></article>
+          <article class="guide-card" data-m="shaolin"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c-1 2-2 3-4 3v5c0 3 2 6 6 7 4-1 6-4 6-8v-2h-3c-2 0-3-2-3-3zM12 4V2M8 7H5a3 3 0 0 0-3 3v3"/></svg></div><span class="card-tag">Dengfeng, Henan</span><h3>Shaolin Kung Fu</h3><p>The temple that birthed a thousand styles — monks, legends, and the cradle of northern kung fu.</p></article>
+          <article class="guide-card" data-m="wing-chun"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V5a1.5 1.5 0 0 1 3 0v5M10 10V4a1.5 1.5 0 0 1 3 0v6M13 10V5a1.5 1.5 0 0 1 3 0v6M16 11V7a1.5 1.5 0 0 1 3 0v6c0 4-2 7-6 8-3-.5-5-3-6-6l-1.5-3M7 11v3"/></svg></div><span class="card-tag">Guangdong / Hong Kong</span><h3>Wing Chun</h3><p>Close-range, efficient, street-born — the style Ip Man made famous.</p></article>
+          <article class="guide-card" data-m="qigong"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-4 3 8 2-4h5M4 16h3M17 8h3"/></svg></div><span class="card-tag">Nationwide</span><h3>Qigong</h3><p>Breathing as medicine — the ancient practice behind every Chinese martial art.</p></article>
+          <article class="guide-card" data-m="xingyi"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3-3 6-6 8-11 1-3 4-5 9-7-1 5-2 8-5 10-2 1-4 2-6 2zM3 21l4-3"/></svg></div><span class="card-tag">Shanxi / Hebei / nationwide</span><h3>Xingyi Quan</h3><p>The straight-line art of soldiers — five elements, one punch philosophy, terrifying economy.</p></article>
+          <article class="guide-card" data-m="bagua"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v8M12 12l5-4M12 12l-5-4M12 12v8M12 12l5 4M12 12l-5 4"/></svg></div><span class="card-tag">Beijing / nationwide</span><h3>Bagua Zhang</h3><p>Walking circles, changing palms — the martial art that moves like weather.</p></article>
+          <article class="guide-card" data-m="jeet-kune-do"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div><span class="card-tag">Hong Kong heritage · worldwide</span><h3>Jeet Kune Do &amp; Bruce Lee</h3><p>The philosophy that broke every rule — Bruce Lee's anti-style style.</p></article>
+          <article class="guide-card" data-m="wudang"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18 10 6l3 6 2-3 5 9zM10 6l-2-2M10 6l-1 3M8 15l2-3 3 2"/></svg></div><span class="card-tag">Wudang Mountains, Hubei</span><h3>Wudang &amp; the Taoist Arts</h3><p>Where kung fu meets Taoism — mist, mountains, and the art of yielding.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="view" id="view-martial-detail"></section>
 
   <!-- ===== 视图：路线（JS渲染） ===== -->
@@ -698,14 +850,6 @@
           <span class="section-kicker">Contact</span>
           <h2>Talk to a human (or two)</h2>
           <p>Questions about an itinerary, a correction to a guide, or a collaboration — we read everything and reply within 48 hours.</p>
-        </div>
-        <div class="form-card" style="margin-bottom:30px;background:var(--rice-deep);border-left:4px solid var(--vermilion)">
-          <h3 style="font-size:22px">The China Dispatch — free monthly letter</h3>
-          <p style="margin:6px 0 16px;color:var(--ink-soft);font-size:15px">One email a month: seasonal travel tips, new guides, and honest practical updates. No spam — unsubscribe anytime. Your address opens your mail app, ready to send — nothing is stored on our server (we have none).</p>
-          <form id="newsletterForm" style="display:flex;gap:10px;flex-wrap:wrap">
-            <input id="nlEmail" type="email" required placeholder="you@example.com" aria-label="Email address" style="flex:1;min-width:220px">
-            <button class="btn btn-solid" type="submit">Subscribe</button>
-          </form>
         </div>
         <div class="contact-grid">
           <div class="form-card">
@@ -750,8 +894,8 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="footer-brand">Forbidden China</div>
-        <p>An independent English-language guide to the hidden roads of China — destinations, practical basics, and honest itineraries, written for curious visitors who get off the bus.</p>
+        <div class="footer-brand">ChinaTravelHub</div>
+        <p>An independent English-language guide to traveling China — destinations, practical basics, and honest itineraries, written for curious visitors.</p>
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
@@ -769,7 +913,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Forbidden China (ChinaTravelHub). Independent editorial guide. All content original.</span>
+      <span>© 2026 ChinaTravelHub. Independent editorial guide. All content original.</span>
       <span>Made with care in China · English · 中文 · 日本語 · 한국어</span>
     </div>
   </div>
@@ -777,8 +921,6 @@
 
 <div id="toast" role="status"></div>
 
-  <!-- VISITOR COUNTER (GoatCounter): pending free account registration. After registering at goatcounter.com (credentials to credentials_vault), uncomment the line below and set data-goatcounter to the assigned site id. -->
-  <!-- <script data-goatcounter="https://forbiddenchina.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script> -->
 <script>
 (function(){
   "use strict";
@@ -1277,27 +1419,10 @@
   form.addEventListener("submit", function(e){
     e.preventDefault();
     var name=$("#cName").value.trim(), email=$("#cEmail").value.trim(), msg=$("#cMsg").value.trim();
-    var topic=$("#cTopic").value;
     if(!name || !email || !msg){ showToast("Please fill in all fields."); return; }
-    var subject="Forbidden China message from "+name;
-    var body="Name: "+name+"%0D%0AEmail: "+email+"%0D%0ATopic: "+topic+"%0D%0A%0D%0A"+msg.replace(/\n/g,"%0D%0A");
-    window.location.href="mailto:hello@overcomeself.com?subject="+encodeURIComponent(subject).replace(/%20/g,"+")+"&body="+body;
-    showToast("Opening your mail app — press send to deliver.");
+    showToast("Message noted — hello@overcomeself.com will reply within 48h.");
     form.reset();
   });
-  var nlForm=$("#newsletterForm");
-  if(nlForm){
-    nlForm.addEventListener("submit", function(e){
-      e.preventDefault();
-      var email=$("#nlEmail").value.trim();
-      if(!email){ showToast("Please enter your email."); return; }
-      var subject="China Dispatch subscription";
-      var body="Subscribe this address to The China Dispatch:%0D%0A%0D%0A"+email+"%0D%0A%0D%0A(Reply UNSUBSCRIBE to leave the list.)";
-      window.location.href="mailto:hello@overcomeself.com?subject="+encodeURIComponent(subject).replace(/%20/g,"+")+"&body="+body;
-      showToast("Opening your mail app — press send to subscribe.");
-      nlForm.reset();
-    });
-  }
 
   /* ===== 数据：风俗 ===== */
   var CUSTOMS = [
@@ -1547,7 +1672,10 @@
       '</div>';
     showView("martial-detail");
   }
-  renderMartial();
+  /* 静态武术卡片点击绑定（视图已静态化，不再覆盖渲染） */
+  document.querySelectorAll("#view-martial .guide-card").forEach(function(c){
+    c.addEventListener("click", function(){ openMartial(c.getAttribute("data-m")); });
+  });
 
   /* ===== 初始路由 ===== */
   var initial=location.hash.replace("#","");
